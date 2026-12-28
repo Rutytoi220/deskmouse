@@ -1,0 +1,25 @@
+# Android / Gradle
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Rust
+host-rs/target/
+
+# Python / OS / Logs
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.log

@@ -1,0 +1,8 @@
+[package]
+name = "cam-mouse-host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+evdev = "0.13"
+ctrlc = { version = "3.4", features = ["termination"] }
