@@ -143,3 +143,9 @@ adb -s <DEVICE_SERIAL> logcat -s CamMouse
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## One-Line Install
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Rutytoi220/deskmouse/main/install.sh | bash
+```
